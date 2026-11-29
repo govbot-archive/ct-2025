@@ -1,0 +1,361 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB07109",
+  "title": "AN ACT CONCERNING IMPLEMENTING CERTAIN RECOMMENDATIONS OF THE TRANSFORMING CHILDREN'S BEHAVIORAL HEALTH POLICY AND PLANNING COMMITTEE AND ABUSE INVESTIGATIONS INVOLVING BEHAVIORAL ANALYSTS.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Advisory bodies",
+    "Autism spectrum disorders",
+    "Behavioral health services",
+    "Child abuse and neglect reports of cases",
+    "Children and Families, Department of",
+    "Complaint",
+    "Early Childhood, Office of",
+    "Grants by the state",
+    "Health Strategy, Office of",
+    "Medicaid",
+    "Public Health, Department of",
+    "Reports",
+    "Social Services, Department of",
+    "State medical assistance program"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [],
+  "actions": [
+    {
+      "description": "REF. TO JOINT COMM. ON Human Services",
+      "date": "2025-02-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "PUBLIC HEARING 0306",
+      "date": "2025-02-28",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "Joint Favorable Substitute",
+      "date": "2025-03-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "FILED WITH LCO",
+      "date": "2025-03-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "REFERRED TO Office of Legislative Research AND Office of Fiscal Analysis 04/01/25",
+      "date": "2025-03-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "RPTD. OUT OF LCO",
+      "date": "2025-04-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "FAV. RPT., TABLED FOR HOUSE CALENDAR",
+      "date": "2025-04-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "HOUSE CALENDAR NUMBER 301",
+      "date": "2025-04-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "FILE NO. 471",
+      "date": "2025-04-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "REF. BY HOUSE TO COMMITTEE ON Appropriations",
+      "date": "2025-04-29",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "Joint Favorable Substitute",
+      "date": "2025-05-05",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "FILED WITH LCO",
+      "date": "2025-05-06",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "filing"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "REFERRED TO Office of Legislative Research AND Office of Fiscal Analysis 05/19/25",
+      "date": "2025-05-12",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "RPTD. OUT OF LCO",
+      "date": "2025-05-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "NEW FILE BY COMM. ON Appropriations",
+      "date": "2025-05-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "TABLED FOR HOUSE CALENDAR",
+      "date": "2025-05-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "FILE NO. 937",
+      "date": "2025-05-19",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Jane M. Garibay",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jane M. Garibay\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tammy R. Exum",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tammy R. Exum\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "File No. 937",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/FC/PDF/2025HB-07109-R000937-FC.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "APP Joint Favorable Substitute",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/TOB/H/PDF/2025HB-07109-R02-HB.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "File No. 471",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/FC/PDF/2025HB-07109-R000471-FC.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "HS Joint Favorable Substitute",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/TOB/H/PDF/2025HB-07109-R01-HB.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Raised Bill",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/TOB/H/PDF/2025HB-07109-R00-HB.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note For File Copy 937",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/FN/PDF/2025HB-07109-R010937-FN.PDF",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Fiscal Note For File Copy 471",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/FN/PDF/2025HB-07109-R000471-FN.PDF",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Bill Analysis For File Copy 937",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/BA/PDF/2025HB-07109-R010937-BA.PDF",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Bill Analysis For File Copy 471",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/BA/PDF/2025HB-07109-R000471-BA.PDF",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "ftp://ftp.cga.ct.gov/pub/data/bill_info.csv",
+      "note": ""
+    },
+    {
+      "url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=HB7109&which_year=2025",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ct/government",
+    "name": "Connecticut",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ct"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:19Z"
+  }
+}

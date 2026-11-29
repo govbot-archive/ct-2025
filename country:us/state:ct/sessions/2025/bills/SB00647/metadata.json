@@ -1,0 +1,452 @@
+{
+  "legislative_session": "2025",
+  "identifier": "SB00647",
+  "title": "AN ACT CONCERNING PROTECTIONS FOR CONSUMER ACCESS TO AFFORDABLE ELECTRICITY.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Administrative Services, Department of",
+    "Boilers and furnaces",
+    "Connecticut Green Bank",
+    "Conservation and load management",
+    "Electric company rates",
+    "Electric distribution companies",
+    "Electric distribution company systems benefit charge",
+    "Electric power",
+    "Electric recharging stations",
+    "Electric suppliers",
+    "Energy Conservation Management Board",
+    "Energy and Environmental Protection, Department of",
+    "Energy assistance",
+    "Energy conservation",
+    "Gas companies",
+    "Grants by the state",
+    "Heating",
+    "Hydroelectric power",
+    "Natural gas",
+    "Nuclear energy",
+    "Nuclear power generating facilities",
+    "Pilots",
+    "Plans",
+    "Public Utilities Regulatory Authority",
+    "Renewable energy sources",
+    "School building projects",
+    "School buses",
+    "State funds",
+    "Studies"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [],
+  "actions": [
+    {
+      "description": "REF. TO JOINT COMM. ON Energy and Technology",
+      "date": "2025-01-16",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "Vote to Draft",
+      "date": "2025-01-30",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "DRAFTED BY COMMITTEE",
+      "date": "2025-02-26",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "REF. TO JOINT COMM. ON Energy and Technology",
+      "date": "2025-02-27",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "PUBLIC HEARING 0306",
+      "date": "2025-02-28",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Stephen G. Harding",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Stephen G. Harding\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Henri Martin",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Henri Martin\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Rob Sampson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Rob Sampson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Paul Cicarella",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Paul Cicarella\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Heather S. Somers",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Heather S. Somers\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tony Hwang",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tony Hwang\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Eric C. Berthel",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Eric C. Berthel\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ryan Fazio",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ryan Fazio\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jeff Gordon",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jeff Gordon\"}",
+      "organization_id": null
+    },
+    {
+      "name": "John A. Kissel",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"John A. Kissel\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Vincent J. Candelora",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Vincent J. Candelora\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tom O'dea",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tom O'dea\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tracy Marra",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tracy Marra\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Devin R. Carney",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Devin R. Carney\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tom Delnicki",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tom Delnicki\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mark W. Anderson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mark W. Anderson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mitch Bolinsky",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mitch Bolinsky\"}",
+      "organization_id": null
+    },
+    {
+      "name": "David Rutigliano",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"David Rutigliano\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tammy Nuccio",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tammy Nuccio\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Christie M. Carpino",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Christie M. Carpino\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Greg S. Howard",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Greg S. Howard\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Tina Courpas",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Tina Courpas\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Seth Bronko",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Seth Bronko\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Donna Veach",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Donna Veach\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Steve Weir",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Steve Weir\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Carol Hall",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Carol Hall\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Mark Decaprio",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Mark Decaprio\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Dave W. Yaccarino",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Dave W. Yaccarino\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Gale L. Mastrofrancesco",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Gale L. Mastrofrancesco\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Irene M. Haines",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Irene M. Haines\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Craig C. Fishbein",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Craig C. Fishbein\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Ben Mcgorty",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Ben Mcgorty\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Joe Canino",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Joe Canino\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jason Buchsbaum",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jason Buchsbaum\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Martin Foncello",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Martin Foncello\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jason Perillo",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jason Perillo\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Brian Lanoue",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Brian Lanoue\"}",
+      "organization_id": null
+    },
+    {
+      "name": "William Pizzuto",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"William Pizzuto\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Committee Bill",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/TOB/S/PDF/2025SB-00647-R01-SB.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Proposed Bill",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/TOB/S/PDF/2025SB-00647-R00-SB.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "ftp://ftp.cga.ct.gov/pub/data/bill_info.csv",
+      "note": ""
+    },
+    {
+      "url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=SB647&which_year=2025",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ct/government",
+    "name": "Connecticut",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ct"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:19Z"
+  }
+}

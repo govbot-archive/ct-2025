@@ -1,0 +1,669 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB07287",
+  "title": "AN ACT CONCERNING THE STATE BUDGET FOR THE BIENNIUM ENDING JUNE 30, 2027, AND MAKING APPROPRIATIONS THEREFOR, AND PROVISIONS RELATED TO REVENUE AND OTHER ITEMS IMPLEMENTING THE STATE BUDGET.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Absentee ballots",
+    "Accounting",
+    "Administrative Services, Department of",
+    "Admissions tax",
+    "Advanced practice nurses",
+    "Advisory bodies",
+    "Aeronautics",
+    "Aerospace",
+    "Agricultural lands",
+    "Agriculture, Department of",
+    "Airports and landing fields",
+    "Alcohol and Drug Policy Council",
+    "Alcoholism treatment",
+    "Alliance school districts",
+    "Artificial intelligence",
+    "Assessments",
+    "Attorney General",
+    "Beverage container deposits",
+    "Bilingual education",
+    "Biotechnology",
+    "Board of Regents for Higher Education",
+    "Boards of education",
+    "Breast feeding",
+    "Budget Reserve Fund (Rainy Day Fund)",
+    "CHET Baby Scholars fund",
+    "Cancer",
+    "Capital Region Development Authority",
+    "Censorship",
+    "Central Connecticut State University",
+    "Chemicals",
+    "Chief Court Administrator",
+    "Children",
+    "Comptroller",
+    "Connecticut Grown food",
+    "Connecticut Higher Education Trust (CHET)",
+    "Connecticut Housing Finance Authority (CHFA)",
+    "Connecticut Lottery Corporation",
+    "Connecticut Municipal Redevelopment Authority",
+    "Connecticut Port Authority",
+    "Connecticut Siting Council",
+    "Connecticut State Colleges and Universities",
+    "Connecticut State Library",
+    "Conservators",
+    "Consultants",
+    "Consumer Protection Department",
+    "Contracts",
+    "Corporation business tax",
+    "Corporation business tax credits for research and development expenses",
+    "Correction Department",
+    "Counseling",
+    "Crime victims",
+    "Criminal justice",
+    "Dental hygienists",
+    "Developmental disabilities, persons with",
+    "Disabled veterans",
+    "Discrimination",
+    "District departments of health",
+    "Diversion assistance for families",
+    "Drinking water",
+    "Driver education",
+    "Drug abuse treatment",
+    "Drugs",
+    "Early voting",
+    "Economic and Community Development, Department of",
+    "Education Department",
+    "Education equalization (Education cost sharing)",
+    "Electronic government information",
+    "Electronic nicotine delivery systems",
+    "Emergency Services and Public Protection, Department of",
+    "Energy and Environmental Protection, Department of",
+    "Energy conservation",
+    "Entrepreneurs",
+    "Family support magistrates",
+    "Fees",
+    "Film production tax credits",
+    "Fines (Penalties)",
+    "Firearms offenders",
+    "Firefighters",
+    "Fiscal Analysis, Office of",
+    "Foster care",
+    "General Fund",
+    "General assistance",
+    "Governmental Accountability, Office of",
+    "Governor",
+    "Grants by the state",
+    "Guardian and ward",
+    "Health Systems Planning Unit",
+    "Health care centers",
+    "Health care centers tax",
+    "Health care providers",
+    "Healthcare Advocate, Office of the",
+    "Higher Education Department",
+    "Home health agencies",
+    "Hospital conversions",
+    "Hospital emergency rooms",
+    "Hospitals",
+    "Housing",
+    "Housing development",
+    "Housing, Department of",
+    "Income tax credits (State)",
+    "Indigent persons",
+    "Intellectual disabilities, persons with",
+    "Investment Advisory Council",
+    "Judge trial referees",
+    "Judges",
+    "Judicial Department",
+    "Judicial salaries",
+    "Juvenile justice",
+    "Labeling",
+    "Labor Department",
+    "Land records",
+    "Language",
+    "Large public building projects",
+    "Law enforcement",
+    "Legislative Commissioners' Office",
+    "Legislative Management, Office of",
+    "Liability",
+    "Libraries",
+    "Licenses",
+    "Long Term Care Ombudsman, Office of",
+    "Magnet schools",
+    "Manufacturing establishments",
+    "Marijuana",
+    "Marijuana and controlled substances tax",
+    "Marital and family therapists",
+    "Mashantucket Pequot Indian Tribe",
+    "Mashantucket Pequot and Mohegan Fund",
+    "Materials Innovation and Recycling Authority",
+    "Medicaid",
+    "Medical Assistance Disproportionate Share - Emergency Assistance Account",
+    "Medical care",
+    "Medical tests",
+    "Mental health services",
+    "Monuments and memorials",
+    "Mothers",
+    "Municipal Finance Advisory Commission",
+    "Municipal Revenue Sharing Fund",
+    "Municipal health departments",
+    "Municipalities",
+    "Neighborhood economic development",
+    "Nurse-midwives",
+    "Nurses",
+    "Nursing home rates",
+    "Nursing home violations",
+    "Nursing homes",
+    "Occupational therapy",
+    "Office space",
+    "Ombudsman",
+    "Opioid Settlement Fund",
+    "Outpatient surgical facilities",
+    "Packaging",
+    "Paramedics",
+    "Pharmaceutical manufacturing companies",
+    "Physical therapists",
+    "Physician assistants",
+    "Pilots",
+    "Plans",
+    "Police training",
+    "Policy and Management, Office of",
+    "Poverty",
+    "Precious metals and stones",
+    "Prevailing wages",
+    "Priority school districts",
+    "Prisoners",
+    "Probate Court Administrator",
+    "Probate judges",
+    "Professional licenses",
+    "Property tax exemptions for veterans",
+    "Property tax liens",
+    "Public Health, Department of",
+    "Public defenders",
+    "Public works contracts",
+    "Quasi-public agencies",
+    "Real estate",
+    "Regional educational service centers",
+    "Registrars of voters",
+    "Reports",
+    "Resources recovery facilities",
+    "Retail trade",
+    "Revenue Services, Department of",
+    "Roberta B. Willis Scholarship program",
+    "Scholarships",
+    "School libraries",
+    "School meals",
+    "School paraprofessionals",
+    "School transportation",
+    "Secretary of the State",
+    "Sex offender registration",
+    "Small contractors",
+    "Social Services, Department of",
+    "Social services",
+    "Social workers",
+    "Solar energy",
+    "Southern Connecticut State University",
+    "Special Transportation Fund",
+    "Special needs children",
+    "State Board of Education",
+    "State Capitol",
+    "State Properties Review Board",
+    "State Treasurer",
+    "State agencies",
+    "State bonds",
+    "State bonds for education",
+    "State bonds, generally",
+    "State budget",
+    "State contracts",
+    "State employee health insurance",
+    "State employees",
+    "State funds",
+    "State grants to municipalities",
+    "State marshals",
+    "State officers",
+    "State procurement",
+    "State surplus funds",
+    "Student truancy",
+    "Students",
+    "Studies",
+    "Survivors",
+    "Tax collection",
+    "Tax credits",
+    "Taxation",
+    "Teacher certification",
+    "Teacher retirement health insurance",
+    "Telecommunications companies",
+    "Temporary Family Assistance (TFA)",
+    "Transfer stations",
+    "Transportation network companies",
+    "Tuition",
+    "Tutoring",
+    "Underground storage tanks",
+    "University of Connecticut Health Center",
+    "Victim Advocate, Office of",
+    "Voting",
+    "Weight loss",
+    "Wholesale trade",
+    "Workers' compensation",
+    "Workforce development",
+    "Youth in crisis"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [],
+  "actions": [
+    {
+      "description": "EMERGENCY CERTIFICATION",
+      "date": "2025-06-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "HOUSE ADOPTED HOUSE AMEND. SCH. A",
+      "date": "2025-06-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "HOUSE REJECTED HOUSE AMEND. SCH. B",
+      "date": "2025-06-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "HOUSE REJECTED HOUSE AMEND. SCH. C",
+      "date": "2025-06-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "HOUSE REJECTED HOUSE AMEND. SCH. D",
+      "date": "2025-06-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "HOUSE REJECTED HOUSE AMEND. SCH. E",
+      "date": "2025-06-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "HOUSE REJECTED HOUSE AMEND. SCH. F",
+      "date": "2025-06-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "amendment-failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "HOUSE PASSED, HOUSE AMEND. SCH. A",
+      "date": "2025-06-02",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "TRANSMITTED PURSUANT TO JOINT RULE 17",
+      "date": "2025-06-02",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "FAV. RPT., TAB. FOR CAL., SEN.",
+      "date": "2025-06-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "reading-2"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "SENATE CALENDAR NUMBER 602",
+      "date": "2025-06-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "SEN. ADOPTED HO. AMEND. SCH. A",
+      "date": "2025-06-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "SEN. REJ. SEN. AMEND. SCH. A",
+      "date": "2025-06-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "SEN. REJ. SEN. AMEND. SCH. B",
+      "date": "2025-06-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "SEN. REJ. SEN. AMEND. SCH. C",
+      "date": "2025-06-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "SEN. REJ. SEN. AMEND. SCH. D",
+      "date": "2025-06-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "SEN. REJ. SEN. AMEND. SCH. E",
+      "date": "2025-06-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "SEN. REJ. SEN. AMEND. SCH. F",
+      "date": "2025-06-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "amendment-failure"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "SEN. PASSED, HO. AMEND. SCH. A",
+      "date": "2025-06-03",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "IN CONCURRENCE",
+      "date": "2025-06-03",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "PUBLIC ACT 25-168",
+      "date": "2025-06-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "TRANSMITTED TO SECRETARY OF THE STATE",
+      "date": "2025-06-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "TRANSMITTED BY SECRETARY OF THE STATE TO GOVERNOR",
+      "date": "2025-06-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    },
+    {
+      "description": "SIGNED BY GOVERNOR",
+      "date": "2025-06-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:19Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Matthew Ritter",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Matthew Ritter\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Martin M. Looney",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Martin M. Looney\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jason Rojas",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jason Rojas\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bob Duff",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Bob Duff\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bobby G. Gibson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Bobby G. Gibson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Fred Gee",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Fred Gee\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Hubert D. Delany",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Hubert D. Delany\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Public Act No. 25-168",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00168-R00HB-07287-PA.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "New Bill",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/TOB/H/PDF/2025HB-07287-R00-HB.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note for HB-7287",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/FN/PDF/2025HB-07287-R00-FN.PDF",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Bill Analysis for HB-7287, as amended by House \"A\"",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/BA/PDF/2025HB-07287-R01-BA.PDF",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Bill Analysis for HB-7287",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/BA/PDF/2025HB-07287-R00-BA.PDF",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "ftp://ftp.cga.ct.gov/pub/data/bill_info.csv",
+      "note": ""
+    },
+    {
+      "url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=HB7287&which_year=2025",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ct/government",
+    "name": "Connecticut",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ct"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:19Z"
+  }
+}

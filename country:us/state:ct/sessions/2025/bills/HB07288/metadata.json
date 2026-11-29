@@ -1,0 +1,443 @@
+{
+  "legislative_session": "2025",
+  "identifier": "HB07288",
+  "title": "AN ACT AUTHORIZING AND ADJUSTING BONDS OF THE STATE AND CONCERNING GRANT PROGRAMS, STATE GRANT COMMITMENTS FOR SCHOOL BUILDING PROJECTS, REVISIONS TO THE SCHOOL BUILDING PROJECTS STATUTES AND VARIOUS PROVISIONS REVISING AND IMPLEMENTING THE BUDGET FOR THE BIENNIUM ENDING JUNE 30, 2027.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [
+    "Absentee ballots",
+    "Administrative Services, Department of",
+    "Advisory bodies",
+    "Affordable housing",
+    "Alliance school districts",
+    "Ansonia",
+    "Arbitration and award",
+    "Arts, Tourism, Culture, History and Film, Connecticut Commission on",
+    "Asbestos",
+    "Ashford",
+    "Auditors of public accounts",
+    "Audits",
+    "Autism spectrum disorders",
+    "Banking Department",
+    "Beverage container deposits",
+    "Block grants",
+    "Board of Regents for Higher Education",
+    "Boards of education",
+    "Bridgeport",
+    "Bridges",
+    "Brownfield remediation and development account",
+    "Brownfields",
+    "Building construction",
+    "Building materials",
+    "Capital Region Development Authority",
+    "Career entry and mobility program",
+    "Charter schools",
+    "Cheshire",
+    "Child care facilities",
+    "Child day care",
+    "Collective bargaining",
+    "Colleges and universities",
+    "Commissions",
+    "Community housing development corporations",
+    "Comptroller",
+    "Congregate housing for the elderly",
+    "Connecticut Housing Finance Authority (CHFA)",
+    "Connecticut Municipal Redevelopment Authority",
+    "Connecticut State Colleges and Universities",
+    "Consumer Counsel, Office of",
+    "Consumer collection agencies",
+    "Contractors",
+    "Danbury",
+    "Developmental disabilities, persons with",
+    "Early Childhood, Office of",
+    "Early childhood education",
+    "Early voting",
+    "Economic and Community Development, Department of",
+    "Economic development financial assistance",
+    "Economic planning and development",
+    "Education Department",
+    "Education equalization (Education cost sharing)",
+    "Election officials",
+    "Elections",
+    "Electric distribution services",
+    "Electric recharging stations",
+    "Electric vehicles",
+    "Electronic government information",
+    "Emergency Services and Public Protection, Department of",
+    "Energy and Environmental Protection, Department of",
+    "Entertainment",
+    "Faculty",
+    "Fairfield",
+    "Farmington",
+    "Fees",
+    "Financial institutions",
+    "Fire districts",
+    "Gaming",
+    "General Assembly employees",
+    "General Assembly members' life insurance",
+    "Glastonbury",
+    "Grants by the state",
+    "Greenwich",
+    "Hartford",
+    "Hazardous substances",
+    "Heating",
+    "Heating, piping and cooling work",
+    "Higher Education Department",
+    "Higher Education, Office of",
+    "Highway maintenance",
+    "Historic preservation",
+    "Historic sites and structures",
+    "Home ownership",
+    "Home ownership loans",
+    "Hospital personnel",
+    "Hospitals",
+    "Housing",
+    "Housing Receivership Revolving Fund",
+    "Housing Trust Fund Program",
+    "Housing and community development projects",
+    "Housing authorities",
+    "Housing development",
+    "Housing for the elderly",
+    "Housing for the homeless",
+    "Housing rehabilitation",
+    "Housing, Department of",
+    "Indoor air pollution",
+    "Infrastructure",
+    "Institutions of higher education",
+    "Intellectual disabilities, persons with",
+    "Labor Relations, State Board of",
+    "Labor arbitration",
+    "Land banks",
+    "Landlord and tenant",
+    "Lead",
+    "Ledyard",
+    "Legislative Office Building",
+    "Life insurance",
+    "Loans",
+    "Loans by the state",
+    "Low and moderate income housing",
+    "Magnet schools",
+    "Maintenance and repair",
+    "Medical examiners",
+    "Mental health",
+    "Middletown",
+    "Moderate income housing",
+    "Montville",
+    "Monuments and memorials",
+    "Municipal Finance Advisory Commission",
+    "Municipal Revenue Sharing Fund",
+    "Municipal elections",
+    "Municipal employee retirement",
+    "Municipal highways",
+    "Municipalities",
+    "New Haven",
+    "Nominations",
+    "Nonprofit organizations",
+    "North Haven",
+    "Norwich",
+    "Nurses",
+    "Nursing home employees",
+    "Nursing homes",
+    "Occupational training",
+    "Paid Family and Medical Leave program",
+    "Payments in lieu of taxes",
+    "Pilots",
+    "Plans",
+    "Police",
+    "Police Officer Standards and Training Council",
+    "Police retirement",
+    "Police training",
+    "Policy and Management, Office of",
+    "Polling places",
+    "Primaries",
+    "Probate Court Administration Fund",
+    "Property tax on motor vehicles",
+    "Public works contracts",
+    "Rebates",
+    "Regional councils of governments",
+    "Reports",
+    "Roxbury",
+    "Rural areas",
+    "School building projects",
+    "School curriculum",
+    "School districts",
+    "School integration",
+    "School paraprofessionals",
+    "Schools",
+    "Sick leave",
+    "Signs",
+    "Small Business Express program",
+    "Social Services, Department of",
+    "Solar electricity work",
+    "Stamford",
+    "State Bond Commission",
+    "State Capitol",
+    "State Elections Enforcement Commission",
+    "State Treasurer",
+    "State agencies",
+    "State bonds for economic development",
+    "State bonds for education",
+    "State bonds for housing",
+    "State bonds, generally",
+    "State buildings",
+    "State contracts",
+    "State grants in lieu of taxes",
+    "State grants to municipalities",
+    "State property",
+    "State trust funds",
+    "State universities",
+    "Student financial aid",
+    "Student loans",
+    "Students",
+    "Studies",
+    "Supportive housing",
+    "Tax credits",
+    "Technical Education and Career System",
+    "Tourism Fund",
+    "Trusts and trustees",
+    "Tuition waivers",
+    "University of Connecticut",
+    "University of Connecticut Health Center",
+    "Urban renewal",
+    "Volunteers",
+    "Voter registration",
+    "Wethersfield",
+    "Willington",
+    "Workforce development"
+  ],
+  "abstracts": [],
+  "other_titles": [],
+  "other_identifiers": [],
+  "actions": [
+    {
+      "description": "EMERGENCY CERTIFICATION",
+      "date": "2025-06-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:18Z"
+      }
+    },
+    {
+      "description": "RULES SUSPENDED",
+      "date": "2025-06-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:18Z"
+      }
+    },
+    {
+      "description": "HOUSE PASSED",
+      "date": "2025-06-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:18Z"
+      }
+    },
+    {
+      "description": "TRANSMITTED PURSUANT TO JOINT RULE 17",
+      "date": "2025-06-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:18Z"
+      }
+    },
+    {
+      "description": "SENATE PASSED",
+      "date": "2025-06-04",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "passage"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:18Z"
+      }
+    },
+    {
+      "description": "IN CONCURRENCE",
+      "date": "2025-06-04",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:18Z"
+      }
+    },
+    {
+      "description": "PUBLIC ACT 25-174",
+      "date": "2025-06-23",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:18Z"
+      }
+    },
+    {
+      "description": "TRANSMITTED TO SECRETARY OF THE STATE",
+      "date": "2025-06-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:18Z"
+      }
+    },
+    {
+      "description": "TRANSMITTED BY SECRETARY OF THE STATE TO GOVERNOR",
+      "date": "2025-06-27",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-receipt"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:18Z"
+      }
+    },
+    {
+      "description": "SIGNED BY GOVERNOR",
+      "date": "2025-06-30",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "executive-signature"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:35:18Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Matthew Ritter",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Matthew Ritter\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Martin M. Looney",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Martin M. Looney\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Jason Rojas",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Jason Rojas\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bob Duff",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Bob Duff\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Bobby G. Gibson",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Bobby G. Gibson\"}",
+      "organization_id": null
+    },
+    {
+      "name": "Patricia Billie Miller",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Patricia Billie Miller\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Public Act No. 25-174",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00174-R00HB-07288-PA.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "New Bill",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/TOB/H/PDF/2025HB-07288-R00-HB.PDF",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [
+    {
+      "note": "Fiscal Note for HB-7288",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/FN/PDF/2025HB-07288-R00-FN.PDF",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "Bill Analysis for HB-7288",
+      "links": [
+        {
+          "url": "https://www.cga.ct.gov/2025/BA/PDF/2025HB-07288-R00-BA.PDF",
+          "media_type": ""
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "ftp://ftp.cga.ct.gov/pub/data/bill_info.csv",
+      "note": ""
+    },
+    {
+      "url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&bill_num=HB7288&which_year=2025",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:ct/government",
+    "name": "Connecticut",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:ct"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:35:18Z"
+  }
+}
